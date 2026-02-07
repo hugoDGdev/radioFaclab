@@ -5,10 +5,10 @@ Le projet sur le long terme serait la mise en place d'un programme ouvert à tou
 ## Ce dont nous avons besoin : 
 ### Software/Hosting : 
 - Création d'un dashboard web pour l'écoute et la gestion de la webradio
-- Mise en place d'un système de diffusion continue hébergé sur une machine du faclab
-        - Encodeur de flux (BUTT par exemple)
-        - Serveur de diffusion Icecast
-        - Système de gestion des contenus audio
+- Mise en place d'un système de diffusion continue hébergé sur une machine du faclab  
+        - Encodeur de flux (BUTT par exemple)  
+        - Serveur de diffusion Icecast  
+        - Système de gestion des contenus audio  
 - Création d'une "borne"/machine en accès libre restreint au faclab pour les personnes souhaitant suggérer de la musique et participer à la gestion de la radio
 
 ### Enregistrement : 
