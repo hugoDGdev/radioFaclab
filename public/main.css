@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0px;
+}
+
+/* Style the header */
+header {
+  background-color: #f1f1f1;
+  padding: 5px;
+  text-align: left;
+  font-size: 15px;
+}
+.main-nav li {
+    display: inline-block;
+    border: none;
+    padding-right: 20px;
+}
+
+.main-nav a {
+    padding: 0;
+    margin-left: 2em;
+}
+
+
+.main-nav a {
+  color: rgb(28, 27, 27);
+  display: block;
+  padding: 1em 1em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.main-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav li {
+  border-bottom: 1px solid #575766;
+}
+
+.main-nav li:last-child {
+  border-bottom: none;
+} 
+
+.main-nav a:hover,
+.main-nav a:focus{
+  background: #e4b363;
+  color: #464655; 
+}
+
+.main-nav a:hover,.main-nav a:focus {
+    background: transparent;
+}
+
+/* Create three unequal columns that floats next to each other */
+.column {
+  float: left;
+  height: 100%; /* Should be removed. Only for demonstration */
+}
+
+/* Left and right column */
+.column.side {
+  width: 15%;
+}
+
+
+/* Middle column */
+.column.middle {
+  width: 60%;
+}
+
+.column.right {
+  width: 25%;
+}
+
+.row {
+  margin-top: 10px;
+  height: calc(100vh - 100px); /* Ajuste selon header + footer */
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.here{
+  color: rgb(125, 121, 121);
+}
+
+/* Style the footer */
+footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 35px; /* hauteur footer */
+  padding-bottom: 10px;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .column.side, .column.middle {
+    width: 100%;
+  }
+}
