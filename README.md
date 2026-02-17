@@ -1,5 +1,5 @@
-# radioFaclab
-RadioFaclab (Nom temporaire) est le projet de créer une radio communautaire et participative au Faclab de l'Université de Genève. Nous souhaitons mettre en place une infrastructure de webradio hébergée directement au faclab, qui permettrait à tous ses auditeurs de participer directement à la programmation musicale, dans des horaires de radio libre.
+# fréquenceFaclab
+fréquenceFaclab est le projet de créer une radio communautaire et participative au Faclab de l'Université de Genève. Nous souhaitons mettre en place une infrastructure de webradio hébergée directement au faclab, qui permettrait à tous ses auditeurs de participer directement à la programmation musicale, dans des horaires de radio libre.
 Le projet sur le long terme serait la mise en place d'un programme ouvert à tous de création libre d'émissions musicales et de podcasts.
 
 ## Ce dont nous avons besoin : 
