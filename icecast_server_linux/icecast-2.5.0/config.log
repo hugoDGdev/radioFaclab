@@ -1363,7 +1363,7 @@ configure:15540: $? = 0
 configure:15540: result: yes
 configure:15548: checking for library containing crypt_r
 configure:15578: gcc -o conftest -g -O2 -std=c99 -Wall -Wextra -Wno-unused-parameter   conftest.c  >&5
-/usr/bin/ld: /tmp/ccxldXQt.o: in function `main':
+/usr/bin/ld: /tmp/ccSINgzk.o: in function `main':
 /home/radio/frequenceFaclab/icecast_server_linux/icecast-2.5.0/conftest.c:84:(.text.startup+0xb): undefined reference to `crypt_r'
 collect2: error: ld returned 1 exit status
 configure:15578: $? = 1
@@ -1945,10 +1945,32 @@ configure: failed program was:
 | }
 configure:15854: result: yes
 configure:15925: checking for pkg-config
-configure:15963: result: no
+configure:15948: found /usr/bin/pkg-config
+configure:15960: result: /usr/bin/pkg-config
+configure:15985: checking pkg-config is at least version 0.9.0
+configure:15988: result: yes
 configure:15998: checking for igloo >= 0.9.4
-configure:16059: result: no
-configure:16062: error: . libigloo (v0.9.4 or newer) is required.
+configure:16005: $PKG_CONFIG --exists --print-errors "igloo >= 0.9.4"
+configure:16008: $? = 0
+configure:16022: $PKG_CONFIG --exists --print-errors "igloo >= 0.9.4"
+configure:16025: $? = 0
+configure:16067: result: yes
+configure:16078: checking for libxml-2.0
+configure:16085: $PKG_CONFIG --exists --print-errors "libxml-2.0"
+Package libxml-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libxml-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libxml-2.0', required by 'virtual:world', not found
+configure:16088: $? = 1
+configure:16102: $PKG_CONFIG --exists --print-errors "libxml-2.0"
+Package libxml-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libxml-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libxml-2.0', required by 'virtual:world', not found
+configure:16105: $? = 1
+configure:16119: result: no
+Package 'libxml-2.0', required by 'virtual:world', not found
+configure:16136: error: Package 'libxml-2.0', required by 'virtual:world', not found. libxml2 is required.
 
 ## ---------------- ##
 ## Cache variables. ##
@@ -2006,8 +2028,8 @@ ac_cv_env_OPENSSL_LIBS_set=
 ac_cv_env_OPENSSL_LIBS_value=
 ac_cv_env_PKG_CONFIG_LIBDIR_set=
 ac_cv_env_PKG_CONFIG_LIBDIR_value=
-ac_cv_env_PKG_CONFIG_PATH_set=
-ac_cv_env_PKG_CONFIG_PATH_value=
+ac_cv_env_PKG_CONFIG_PATH_set=set
+ac_cv_env_PKG_CONFIG_PATH_value=/usr/local/lib/pkgconfig:
 ac_cv_env_PKG_CONFIG_set=
 ac_cv_env_PKG_CONFIG_value=
 ac_cv_env_SPEEX_CFLAGS_set=
@@ -2092,6 +2114,7 @@ ac_cv_path_EGREP='/usr/bin/grep -E'
 ac_cv_path_FGREP='/usr/bin/grep -F'
 ac_cv_path_GREP=/usr/bin/grep
 ac_cv_path_SED=/usr/bin/sed
+ac_cv_path_ac_pt_PKG_CONFIG=/usr/bin/pkg-config
 ac_cv_path_install='/usr/bin/install -c'
 ac_cv_path_lt_DD=/usr/bin/dd
 ac_cv_path_mkdir=/usr/bin/mkdir
@@ -2160,6 +2183,8 @@ lt_cv_sys_max_cmd_len=1572864
 lt_cv_to_host_file_cmd=func_convert_file_noop
 lt_cv_to_tool_file_cmd=func_convert_file_noop
 lt_cv_truncate_bin='/usr/bin/dd bs=4096 count=1'
+pkg_cv_LIBIGLOO_CFLAGS='-I/usr/local/include -pthread '
+pkg_cv_LIBIGLOO_LIBS='-L/usr/local/lib -ligloo -pthread '
 
 ## ----------------- ##
 ## Output variables. ##
@@ -2181,7 +2206,7 @@ AUTOMAKE='${SHELL} '\''/home/radio/frequenceFaclab/icecast_server_linux/icecast-
 AWK='gawk'
 CC='gcc'
 CCDEPMODE='depmode=gcc3'
-CFLAGS='-g -O2 -std=c99 -Wall -Wextra -Wno-unused-parameter'
+CFLAGS='-g -O2 -std=c99 -Wall -Wextra -Wno-unused-parameter -I/usr/local/include -pthread '
 CPP='gcc -E'
 CPPFLAGS=''
 CSCOPE='cscope'
@@ -2225,12 +2250,12 @@ INSTALL_SCRIPT='${INSTALL}'
 INSTALL_STRIP_PROGRAM='$(install_sh) -c -s'
 LD='/usr/bin/ld -m elf_x86_64'
 LDFLAGS=''
-LIBIGLOO_CFLAGS=''
-LIBIGLOO_LIBS=''
+LIBIGLOO_CFLAGS='-I/usr/local/include -pthread '
+LIBIGLOO_LIBS='-L/usr/local/lib -ligloo -pthread '
 LIBOBJS=''
 LIBRHASH_CFLAGS=''
 LIBRHASH_LIBS=''
-LIBS='-lcrypt '
+LIBS='-lcrypt  -L/usr/local/lib -ligloo -pthread '
 LIBTOOL='$(SHELL) $(top_builddir)/libtool'
 LIBXML2_CFLAGS=''
 LIBXML2_LIBS=''
@@ -2266,9 +2291,9 @@ PACKAGE_TARNAME='icecast'
 PACKAGE_URL=''
 PACKAGE_VERSION='2.5.0'
 PATH_SEPARATOR=':'
-PKG_CONFIG=''
+PKG_CONFIG='/usr/bin/pkg-config'
 PKG_CONFIG_LIBDIR=''
-PKG_CONFIG_PATH=''
+PKG_CONFIG_PATH='/usr/local/lib/pkgconfig:'
 PTHREAD_CC=''
 PTHREAD_CFLAGS=''
 PTHREAD_CPPFLAGS=''
