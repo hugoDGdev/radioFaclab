@@ -12,8 +12,6 @@ for line in icecast:
    icecastL.append(line.strip()) 
 icecast.close()
 
-print(icecastL)
-
 icecast_url = "icecast://source:" + icecastL[0] + "@" + icecastL[1] + ":" + icecastL[2] + "/stream"
 path = "../music/test"
 
