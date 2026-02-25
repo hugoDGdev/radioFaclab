@@ -2,5 +2,3 @@
 icecast.txt
 icecast.xml
 /icecast_server/Icecast/log
-*.mp3
-/music
